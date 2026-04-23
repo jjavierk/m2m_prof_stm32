@@ -1,0 +1,5 @@
+../Core/Src/main.c:64:6:print_results	0	static
+../Core/Src/main.c:137:6:SystemClock_Config	88	static,ignoring_inline_asm
+../Core/Src/main.c:74:5:main	64	static,ignoring_inline_asm
+../Core/Src/main.c:269:6:my_avg_and_var	4	static
+../Core/Src/main.c:290:6:Error_Handler	0	static,ignoring_inline_asm

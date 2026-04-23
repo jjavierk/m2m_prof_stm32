@@ -1,0 +1,11 @@
+../Core/Src/stm32f4xx_it.c:62:5:get_dma_cpy_done	0	static
+../Core/Src/stm32f4xx_it.c:81:6:NMI_Handler	0	static
+../Core/Src/stm32f4xx_it.c:96:6:HardFault_Handler	0	static
+../Core/Src/stm32f4xx_it.c:111:6:MemManage_Handler	0	static
+../Core/Src/stm32f4xx_it.c:126:6:BusFault_Handler	0	static
+../Core/Src/stm32f4xx_it.c:141:6:UsageFault_Handler	0	static
+../Core/Src/stm32f4xx_it.c:156:6:SVC_Handler	0	static
+../Core/Src/stm32f4xx_it.c:169:6:DebugMon_Handler	0	static
+../Core/Src/stm32f4xx_it.c:182:6:PendSV_Handler	0	static
+../Core/Src/stm32f4xx_it.c:195:6:SysTick_Handler	0	static
+../Core/Src/stm32f4xx_it.c:216:6:DMA2_Stream0_IRQHandler	0	static

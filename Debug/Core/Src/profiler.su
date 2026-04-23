@@ -1,0 +1,3 @@
+../Core/Src/profiler.c:17:6:profiler_init	4	static
+../Core/Src/profiler.c:24:6:profiler_start	0	static
+../Core/Src/profiler.c:29:5:profiler_stop	0	static

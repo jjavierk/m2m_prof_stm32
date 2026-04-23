@@ -1,0 +1,5 @@
+../Core/Src/dma_mem_tests.c:18:6:mem_test_memset	8	static
+../Core/Src/dma_mem_tests.c:25:5:f2r_no_dma_test	8	static
+../Core/Src/dma_mem_tests.c:42:5:f2r_with_dma_test	16	static
+../Core/Src/dma_mem_tests.c:74:5:r2r_no_dma_test	8	static
+../Core/Src/dma_mem_tests.c:91:5:r2r_with_dma_test	16	static
